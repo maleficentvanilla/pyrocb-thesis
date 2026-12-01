@@ -1,0 +1,11 @@
+# data
+data/ 
+*.nc
+*.h5
+
+# secrets
+.env
+
+# python temporary files
+__pycache--/
+.ipynb_checkpoints/
